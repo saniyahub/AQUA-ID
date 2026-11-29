@@ -1,2 +1,2 @@
-# AQUA-ID1
-A low-cost, portable, modular and offline water quality monitoring system designed to measure pH, TDS and turbidity, compare readings across different water sources against baseline values, and flag potential changes through an offline alert mechanism.
+# AQUA-ID
+An offline, portable water quality monitoring and source intelligence prototype built using ESP32 and pH, TDS and turbidity sensors. It enables source-wise measurements, historical comparison, baseline-based assessment and identification of changes in water quality.
